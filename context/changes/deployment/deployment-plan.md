@@ -50,11 +50,11 @@ Lokalny sprawdzian przed publikacją: `npm run build` i `npm run preview` (worke
 
 Robi to Workers Builds, nie GitHub Actions.
 
-- [ ] Dashboard → Workers & Pages → worker `print-it` → Settings → Builds → Connect → `NataliaSoltys/printIT`.
-- [ ] Gałąź produkcyjna: `main`. Build: `npm run build`. Deploy: `npx wrangler deploy`.
-- [ ] Nazwa workera w dashboardzie = `print-it` (jak `name` w `wrangler.jsonc`).
+- [ ] W Settings → Builds kliknąć **GitHub** (przycisk jest na otwartej stronie) i wybrać `NataliaSoltys/printIT`. Token z `wrangler login` dostaje 403 na Workers Builds API, więc to połączenie jest tylko w dashboardzie.
+- [ ] Gałąź produkcyjna: `main`. Build: `npm run build`. Deploy: `npx wrangler deploy`. Zmienna builda: `NODE_VERSION=22.14.0`.
+- [x] Nazwa workera w dashboardzie = `print-it` (jak `name` w `wrangler.jsonc`).
 - [ ] Build używa Node zgodnego z `.nvmrc` (22.14.0).
-- [ ] Push na `main` publikuje produkcję. Rollback: `npx wrangler rollback` (nie cofa danych Supabase).
+- [ ] Po połączeniu Builds push na `main` publikuje produkcję. Kod jest już na `main` (`267dd64`). Rollback: `npx wrangler rollback` (nie cofa danych Supabase). GitHub Actions nie ma joba deploy.
 
 ## Poza zakresem
 
